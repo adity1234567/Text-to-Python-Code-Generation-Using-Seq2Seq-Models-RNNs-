@@ -176,14 +176,8 @@ Solution: Dropout, early stopping, and validation monitoring
 - Multi-task Learning: Joint training for code generation and documentation
 - Reinforcement Learning: Use execution feedback to improve generation quality
 
----
 
-# References
 
-- Sequence to Sequence Learning with Neural Networks
-- Neural Machine Translation by Jointly Learning to Align and Translate
-- CodeSearchNet Challenge
-- PyTorch Documentation
 
 ---
 
